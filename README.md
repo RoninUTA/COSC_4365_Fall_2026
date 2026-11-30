@@ -10,7 +10,7 @@
 ## Your Name
 
 - GitHub username: your-username
-- Section: (example: 1302-510 (or 1302-520):
+- Section: (example: 1302-510 or 1302-520):
 - Course: (example: Introduction to Computer Science)
 
 
