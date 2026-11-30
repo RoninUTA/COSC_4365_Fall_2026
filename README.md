@@ -1,9 +1,11 @@
-Create Your Markdown File
+# Instructions
 
-    Make sure your branch is selected in the branch dropdown. It should show your name, not main.
-    Click Add file, then Create new file.
-    In the filename box at the top, type your branch name followed by .md. For example: ccopeland.md
-    In the editor below, add the following content, filling in your own details:
+## Create Your Markdown File
+
+- Make sure your branch is selected in the branch dropdown. It should show your name, not main.
+- Click Add file, then Create new file.
+- In the filename box at the top, type your branch name followed by .md. For example: ccopeland.md
+- In the editor below, add the following content, filling in your own details:
 
 ## Your Name
 
