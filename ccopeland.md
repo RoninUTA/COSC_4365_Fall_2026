@@ -1,0 +1,3 @@
+- GitHub username: roninuta
+- Section: COSC 4365-010
+- Course: COSC 4365 Secure Software Programming
